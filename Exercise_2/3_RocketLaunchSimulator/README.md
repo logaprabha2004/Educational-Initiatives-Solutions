@@ -16,14 +16,9 @@ The project demonstrates the use of key design patterns including Singleton, Com
 - Modular and extensible architecture.
 
  Project Structure
-RocketLaunchSimulator/
-├── src/
-│ ├── patterns/ # Design patterns (Singleton, Command, Observer)
-│ ├── models/ # Rocket state and simulation logic
-│ ├── ui/ # Console UI for user input and command execution
-│ └── Main.java # Application entry point
-├── README.md # This documentation file
-├── .gitignore # Ignored files in version control
+
+
+<img width="242" height="280" alt="{123623C2-486D-474F-B255-9DC618268840}" src="https://github.com/user-attachments/assets/237a7523-981d-449c-9692-f012af961a02" />
 
 text
 

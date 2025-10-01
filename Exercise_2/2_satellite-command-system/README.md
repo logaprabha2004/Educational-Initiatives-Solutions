@@ -36,16 +36,8 @@ Getting Started
 
 2. Project Structure
 
-satellite-command-system/
-├── src/
-│   └── Main.java
-│   └── com/
-│       └── company/
-│           └── satellite/
-│               ├── core/
-│               ├── commands/
-│               ├── exceptions/
-│               └── logger/
+<img width="327" height="330" alt="{458F234E-EFB4-4E10-9F53-1A7222CA5CF8}" src="https://github.com/user-attachments/assets/ea4d8ad5-96a2-40c3-9887-e9acde43d72f" />
+
 
 Compiling
 

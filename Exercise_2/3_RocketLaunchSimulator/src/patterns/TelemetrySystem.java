@@ -1,6 +1,4 @@
-package models;
-
-import patterns.Observer;
+package patterns;
 
 public class TelemetrySystem implements Observer {
     @Override

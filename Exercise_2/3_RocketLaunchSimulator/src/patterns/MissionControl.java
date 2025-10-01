@@ -11,9 +11,13 @@ public class MissionControl {
     }
 
     public static MissionControl getInstance() {
-        if (instance == null) instance = new MissionControl();
+        if (instance == null) {
+            instance = new MissionControl();
+        }
         return instance;
     }
 
-    public Rocket getRocket() { return rocket; }
+    public Rocket getRocket() {
+        return rocket;
+    }
 }
